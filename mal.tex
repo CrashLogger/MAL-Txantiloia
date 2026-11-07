@@ -1,0 +1,263 @@
+\documentclass[a4paper,10pt,twoside]{report}
+\usepackage[basque]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{color}
+\usepackage{fancyhdr}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{parskip}
+\usepackage{textcomp}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{url}
+\usepackage{xcolor}
+
+%EHU formatua
+
+\geometry{
+    left=20mm,
+    right=20mm,
+    top=20mm,
+    bottom=25mm
+}
+
+\setlength{\headheight}{14mm}
+
+\usepackage{fontspec}
+\setmainfont[
+    Path = fonts/EHUSans/,
+    Extension = .otf,
+    UprightFont = *-Regular,
+    BoldFont = *-Bold,
+    ItalicFont = *-Italic,
+    BoldItalicFont = *-BoldItalic
+]{EHUSans}
+
+\usepackage{tikz} \usepackage{xcolor}
+\definecolor{EHUrdina}{HTML}{3D6798}
+
+% Zerrendetan ................... # ager dadin
+\renewcommand{\cftdotsep}{0.5}
+
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}} \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}} \renewcommand{\cftfigleader}{\cftdotfill{\cftdotsep}} \renewcommand{\cfttableader}{\cftdotfill{\cftdotsep}}
+
+% Tituluak mugitzeko eta polito ipintzeko
+
+\titleformat{\chapter}
+    {\fontsize{20pt}{24pt}\bfseries}
+    {\thechapter}
+    {1em}
+    {}
+
+\titlespacing*{\chapter} {0pt} {-30pt} {15pt}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyhead[LE]{\includegraphics[height=12mm]{images/logos/ehu-eib-logo.pdf}}
+    \fancyhead[RO]{\includegraphics[height=12mm]{images/logos/ehu-eib-logo.pdf}}
+    \fancyfoot[LE]{\thepage}
+    \fancyfoot[RO]{\thepage}
+    \renewcommand{\headrulewidth}{0.2pt}
+    \renewcommand{\footrulewidth}{0.2pt}
+}
+
+\pagestyle{plain}
+
+% Dokumentuaren metadatuak
+
+\title{Master Amaierako Lana}
+\author{Izena Abizena Abizena}
+\date{\today}
+
+\begin{document}
+
+\begin{titlepage}
+
+\begin{tikzpicture}[remember picture,overlay]
+	\node[anchor=north west]
+	%Hau zentratu dut EIB-ko logoa enkajatu dadin. Agian era automatikoren bat dago lortzeko edozein irudirentzat.
+	at ([xshift=8.05cm,yshift=-0.5cm]current page.north west)
+	{\includegraphics[height=2cm]{images/logos/ehu-eib-logo.pdf}};
+	% Blue band
+	\fill[EHUrdina]
+	([yshift=-2.5cm]current page.north west)
+	rectangle
+	([yshift=-7cm]current page.north east);
+\end{tikzpicture}
+
+% Atal urdinaren barruko testua
+
+\vspace{-0.3cm}
+
+\begin{center}
+    \fontsize{16pt}{18pt}\selectfont
+    \color{white}
+    \bfseries
+    Telekomunikazio Ingeniaritzako Masterra
+\end{center}
+
+\vspace{-0.25cm}
+
+\begin{center}
+    \fontsize{26pt}{30pt}\selectfont
+    \color{white}
+    \bfseries
+    MASTER AMAIERAKO LANA
+\end{center}
+
+% Irudia, Izenburua
+
+\vspace{1.5cm}
+
+\begin{center}
+    \fontsize{20pt}{22pt}\selectfont
+    \color{black}
+    \bfseries
+    \textit{ZURE MAL-AREN TITULUA HEMEN!! :)}
+\end{center}
+
+\vspace{1cm}
+
+\begin {center}
+    \includegraphics[width=10cm,height=10cm]{images/badge-4.png}
+\end{center}
+
+\vspace{1cm}
+
+\begin{center}
+
+    \includegraphics[width=2cm]{images/badge-1.png}  
+    \hspace{0.5cm}
+    \includegraphics[width=2cm]{images/badge-2.png} 
+    \hspace{0.5cm}
+    \includegraphics[width=2cm]{images/badge-3.png}
+
+\end{center}
+
+\vspace{1cm}
+
+\begin{tabular}{  p{5cm} p{12cm}  }
+\raggedleft{\textbf{Ikaslea}} & 1. Abizena 2. Abizena, Izena \\
+\end{tabular}
+\vspace{0.05cm}
+\rule{\textwidth}{0.2pt}\\
+\vspace{0.05cm}
+\begin{tabular}{  p{5cm} p{12cm}  }
+\raggedleft{\textbf{Zuzendaria}} & 1. Abizena 2. Abizena, Izena \\
+\raggedleft{\textbf{Zuzendarikidea}} & 1. Abizena 2. Abizena, Izena \\
+\end{tabular}
+\rule{\textwidth}{0.2pt}\\
+\begin{tabular}{  p{2cm} p{5cm} p{1cm} p{1cm} p{6cm} }
+    \textbf{Ikasturtea:} & 2026-2027 & & \textbf{Data:} & Bilbon, 2027-ko Otsailaren 15ean\\
+\end{tabular}
+
+\vspace{2.5cm}
+
+% EHU Portada
+
+\end{titlepage}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\chapter*{Akronimoen zerrenda}
+
+% 3 laburpen behar ditugunez, chapter zehatzekin ordezkatzea errazagoa da. gainera, formatua mantentzen dute.
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+
+\chapter*{Laburpena}
+\addcontentsline{toc}{chapter}{Laburpena}
+
+\chapter*{Resumen}
+\addcontentsline{toc}{chapter}{Resumen}
+
+\chapter{Kapitulu-Arrunta}
+Hauen formatua aldatu egin dut \cite{train_gremlins_2025} nahi dudalako.
+Dokumentu oso honek itxura arraroa du, formatu gauza guztiak probatzen ari naizelako \cite{orbital_potato_2027}.
+
+\section{Atala}
+
+Lehen orria
+
+\newpage
+
+\subsection{Azpiatala}
+Bigarren orria
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=10cm,height=10cm]{images/badge-2.png}
+    \caption{Teleko 2. Maila not bad.}
+    \vspace{-5pt}
+    \label{fig:gtele-2}
+\end{figure}
+
+\newpage
+
+\section{Atal flojutxoa}
+
+Hirugarren orria
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=10cm,height=10cm]{images/badge-1.png}
+    \caption{Teleko 1. Maila, not epic.}
+    \vspace{-5pt}
+    \label{fig:gtele-1}
+\end{figure}
+
+\chapter{BESTE Kapitulu-Arrunta}
+
+Lehen orria
+
+\newpage
+
+Informazio hau lehen orrian ematea garrantzitsua da!! :)
+\begin{table}[ht]
+    \centering
+    \begin{tabular}{  p{5cm} p{12cm}  }
+    \raggedleft{\textbf{Zuzendaria}} & 1. Abizena 2. Abizena, Izena \\
+    \raggedleft{\textbf{Zuzendarikidea}} & 1. Abizena 2. Abizena, Izena \\
+    \end{tabular}
+    \caption{Informazio Garrantzitsua}
+    \vspace{-15pt}
+    \label{tab:Important-Info}
+\end{table}
+
+\section{Atal epikoa}
+
+Bigarren orria
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=10cm,height=10cm]{images/badge-4.png}
+    \caption{Teleko 4. Maila oso hardcore.}
+    \vspace{-5pt}
+    \label{fig:gtele-4}
+\end{figure}
+
+\newpage
+
+Hirugarren orria \cite{rubber_duck_2026}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=10cm,height=10cm]{images/badge-3.png}
+    \caption{Teleko 3. Maila gehiegi zen.}
+    \vspace{-5pt}
+    \label{fig:gtele-3}
+\end{figure}
+
+
+\bibliographystyle{ieeetr}
+\bibliography{refs}
+
+
+\end{document}
